@@ -1,10 +1,10 @@
 # Latest results
 
-Data from 2026-11-19 19:38 to 2026-12-13 09:54 (Swiss time), 25 day file(s), 44 snapshots.
+Data from 2026-11-19 19:38 to 2026-12-14 01:44 (Swiss time), 26 day file(s), 45 snapshots.
 
-- Rows collected: 3,628
-- Unique departures: 3,628
-- Departures analysed (close to departure, with delay data): 2,312
+- Rows collected: 3,630
+- Unique departures: 3,630
+- Departures analysed (close to departure, with delay data): 2,313
 - On time (under 3 min late): 98.0%
 - Average delay: 0.31 min
 - 5+ min late: 1.1%
