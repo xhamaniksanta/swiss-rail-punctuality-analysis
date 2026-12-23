@@ -1,0 +1,9 @@
+snapshot_time,station_queried,station_returned,category,number,line,operator,destination,planned_departure,forecast_departure,delay_min,planned_platform,forecast_platform
+2026-12-24T00:45:10+01:00,Genève,Genève,R,L4,R L4,SBB,Coppet,2026-12-24T01:00:00+0100,2026-12-24T01:00:00+0100,0,1,
+2026-12-24T00:45:10+01:00,Genève,Genève,R,L4,R L4,SBB,Annemasse,2026-12-24T01:01:00+0100,2026-12-24T01:01:00+0100,0,2,
+2026-12-24T00:45:10+01:00,Genève,Genève,R,L5,R L5,SBB,La Plaine,2026-12-24T01:04:00+0100,2026-12-24T01:05:00+0100,1,10,
+2026-12-24T00:45:10+01:00,Luzern,Luzern,S,1,S 1,SBB,Zug,2026-12-24T00:51:00+0100,2026-12-24T00:51:00+0100,0,11,
+2026-12-24T00:45:10+01:00,Winterthur,Winterthur,IR,13,IR 13,SBB,St. Gallen,2026-12-24T00:45:00+0100,2026-12-24T00:46:00+0100,1,4,
+2026-12-24T00:45:10+01:00,Winterthur,Winterthur,S,30,S 30,THURBO,Weinfelden,2026-12-24T00:49:00+0100,2026-12-24T00:49:00+0100,0,6,
+2026-12-24T00:45:10+01:00,Winterthur,Winterthur,S,35,S 35,THURBO,Wil SG,2026-12-24T00:50:00+0100,2026-12-24T00:50:00+0100,0,1,
+2026-12-24T00:45:10+01:00,St. Gallen,St. Gallen,IR,32,IR 32,SOB-sob,Herisau,2026-12-24T01:05:00+0100,2026-12-24T01:05:00+0100,0,5,
